@@ -1,4 +1,5 @@
 import { HashLink } from 'react-router-hash-link';
+import FootnotePopover from '../components/FootnotePopover';
 import sections from '../researchProposal.json';
 
 const references = [
@@ -10,7 +11,18 @@ const references = [
 function Paragraph({ text }) {
   return <p>{text.split(/(malicious\.1|results\.2|We plan to use LinuxArena)/).map((part, index) => {
     const citation = part === 'We plan to use LinuxArena' ? [part, part, '3'] : part.match(/^(malicious\.|results\.)([12])$/);
-    return citation ? <span key={index}>{citation[1]}<sup><HashLink to={`/research/contextual-discontinuity#reference-${citation[2]}`} aria-label={`Reference ${citation[2]}`}>{citation[2]}</HashLink></sup></span> : part;
+    if (!citation) return part;
+
+    const number = Number(citation[2]);
+    const [href, title, note] = references[number - 1];
+    return (
+      <span key={index}>
+        {citation[1]}
+        <FootnotePopover number={number} idPrefix="proposal-citation" label="Reference">
+          <a href={href} target="_blank" rel="noopener noreferrer">{title}</a>{note && ` ${note}`}
+        </FootnotePopover>
+      </span>
+    );
   })}</p>;
 }
 
@@ -26,7 +38,11 @@ export default function ResearchProposal() {
       </nav>
       <article>
         <h1>Contextual Discontinuity and Long-Horizon Adversarial Coordination</h1>
-        <p className="t-proposal-meta">Research proposal · Bennett Bishop · <time dateTime="2026-10-09">9 October 2026</time> · Work in progress</p>
+        <p className="t-proposal-meta">Research proposal · Bennett Bishop · <time dateTime="2026-10-09">9 October 2026</time></p>
+        <div className="t-proposal-links" aria-label="Proposal formats">
+          <a className="t-proposal-link" href="https://substack.com/home/post/p-221546238" target="_blank" rel="noopener noreferrer">Read on Substack ↗</a>
+          <a className="t-proposal-link" href={`${process.env.PUBLIC_URL}/research/contextual-discontinuity-proposal.pdf`} target="_blank" rel="noopener noreferrer">View PDF ↗</a>
+        </div>
         <div className="t-interest-copy">
           {sections.map(section => (
             <section className="t-update-topic" id={section.id} key={section.id}>
