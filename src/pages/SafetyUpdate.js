@@ -16,8 +16,8 @@ export default function SafetyUpdate() {
       </nav>
       <h1>October 2026 Update: Shifting focus to AI Safety</h1>
       <div className="t-interest-copy">
-        <p>I've stepped away from fintech to focus on AI safety research. I’m motivated by a passion for protecting those around me and for helping the human race endure. I am also, conveniently, very entertained by the philosophical and technical problems which arise from AI Safety.</p>
-        <p>My main focus is <SourceLink href="https://www.redwoodresearch.org/research/ai-control">AI control</SourceLink>. I worry that sufficiently advanced systems may develop incentives toward self-preservation (article on this coming soon), so I see control protocols as a practical way to reduce risk while deeper alignment questions remain unresolved.</p>
+        <p>I've stepped away from fintech to focus on AI safety research. I’m motivated by a passion for protecting those around me and for helping the human race endure. I’m especially concerned about two AI safety risks: advanced AI making humanity obsolete over the long term, and bad actors misusing AI in the near term.</p>
+        <p>I care about making practical contributions to AI safety. For that reason, my main focus is <SourceLink href="https://www.redwoodresearch.org/research/ai-control">AI control</SourceLink>. I see control protocols as a practical way to reduce risk while deeper alignment questions remain unresolved.</p>
         <p>Some of my hypotheses / areas of interest:</p>
 
         <section className="t-update-topic">
