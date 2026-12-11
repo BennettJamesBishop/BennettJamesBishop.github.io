@@ -684,6 +684,30 @@ section[id] { scroll-margin-top: 76px; }
 .t-pilot-copy { overflow-wrap: anywhere; }
 .t-pilot-copy h2,
 .t-pilot-copy h3 { scroll-margin-top: 24px; }
+.t-pilot-copy h2[id] { scroll-margin-top: 80px; }
+.t-section-nav { margin: 20px 0 28px; border-top: 1px solid var(--rule-2); border-bottom: 1px solid var(--rule-2); }
+.t-section-nav > details > summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 52px; padding: 12px 2px; cursor: pointer; list-style: none; font-size: 13px; color: var(--fg); }
+.t-section-nav > details > summary::-webkit-details-marker { display: none; }
+.t-section-nav > details > summary::after { content: ''; width: 7px; height: 7px; flex: none; margin-right: 3px; border-right: 1px solid var(--accent); border-bottom: 1px solid var(--accent); transform: rotate(45deg) translateY(-2px); transition: transform .18s ease; }
+.t-section-nav > details[open] > summary { border-bottom: 1px solid var(--rule-2); }
+.t-section-nav > details[open] > summary::after { transform: rotate(225deg) translate(-1px, -1px); }
+.t-section-nav-hint { margin-left: auto; color: var(--fg-dim); font-size: 12px; }
+.t-section-nav summary:focus-visible,
+.t-section-nav a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.t-section-nav-links,
+.t-section-nav-nested,
+.t-section-nav-wide-group { margin: 0; padding: 14px 0 18px; list-style: none; }
+.t-section-nav-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.t-section-nav-links { display: grid; grid-template-columns: 1fr; align-content: start; gap: 2px; }
+.t-section-nav-nested { display: grid; grid-template-columns: 1fr; gap: 0; padding: 4px 0 4px 14px; }
+.t-section-nav-wide-group > li > .t-section-nav-nested { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+.t-section-nav li { min-width: 0; }
+.t-section-nav a { display: block; padding: 6px 8px; border: 0; color: var(--fg-dim); font-size: 12px; line-height: 1.55; overflow-wrap: anywhere; }
+.t-section-nav a:hover { background: var(--bg-2); color: var(--accent); }
+.t-section-nav-nested a { font-size: 11px; }
+.t-section-nav-group > a { color: var(--fg); font-weight: 500; }
+.t-section-nav a:focus-visible { color: var(--accent); }
+.t-update-page section[id] { scroll-margin-top: 80px; }
 .t-pilot-table-wrap { width: 100%; overflow-x: auto; margin: 12px 0 24px; }
 .t-pilot-copy table { min-width: 680px; width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.55; }
 .t-pilot-copy th,
@@ -693,6 +717,7 @@ section[id] { scroll-margin-top: 76px; }
 .t-pilot-copy code { font-size: .9em; overflow-wrap: anywhere; }
 .t-pilot-methods { margin-top: 32px; border-top: 1px solid var(--rule-2); border-bottom: 1px solid var(--rule-2); }
 .t-pilot-methods > summary { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 18px 0; cursor: pointer; list-style: none; }
+.t-pilot-methods > summary[id] { scroll-margin-top: 80px; }
 .t-pilot-methods > summary::-webkit-details-marker { display: none; }
 .t-pilot-methods-heading { font-size: clamp(18px, 3vw, 22px); line-height: 1.5; font-weight: 600; }
 .t-pilot-methods-toggle { color: var(--accent); font-size: 13px; white-space: nowrap; }
@@ -704,6 +729,14 @@ section[id] { scroll-margin-top: 76px; }
 .t-pilot-loading,
 .t-pilot-load-error { line-height: 1.8; margin-top: 32px; }
 .t-pilot-load-error a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 640px) {
+  .t-section-nav { margin: 16px 0 24px; }
+  .t-section-nav-columns { grid-template-columns: 1fr; gap: 0; }
+  .t-section-nav-links { gap: 0; }
+  .t-section-nav-wide-group > li > .t-section-nav-nested { grid-template-columns: 1fr; }
+  .t-section-nav-group-wide > .t-section-nav-nested { grid-template-columns: 1fr; }
+  .t-section-nav > details > summary { min-height: 48px; }
+}
 .t-proposal-references { list-style: decimal; padding-left: 24px; }
 .t-proposal-page section, .t-proposal-references li { scroll-margin-top: 80px; }
 .t-proposal-page sup { margin-left: 2px; }

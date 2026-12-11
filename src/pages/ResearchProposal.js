@@ -1,6 +1,9 @@
 import { HashLink } from 'react-router-hash-link';
 import FootnotePopover from '../components/FootnotePopover';
+import SectionNav from '../components/SectionNav';
 import sections from '../researchProposal.json';
+
+const sectionLinks = [...sections.map(({title, id}) => ({title, id})), {title: 'References', id: 'references'}];
 
 const references = [
   ['https://arxiv.org/abs/2504.10374', 'Bhatt et al., “Ctrl-Z: Controlling AI Agents via Resampling” (BashBench).', 'Discussion of multi-step attacks in BashBench.'],
@@ -43,6 +46,7 @@ export default function ResearchProposal() {
           <a className="t-proposal-link" href="https://substack.com/home/post/p-221546238" target="_blank" rel="noopener noreferrer">Read on Substack ↗</a>
           <a className="t-proposal-link" href={`${process.env.PUBLIC_URL}/research/contextual-discontinuity-proposal.pdf`} target="_blank" rel="noopener noreferrer">View PDF ↗</a>
         </div>
+        <SectionNav path="/research/contextual-discontinuity" sections={sectionLinks} />
         <div className="t-interest-copy">
           {sections.map(section => (
             <section className="t-update-topic" id={section.id} key={section.id}>
@@ -61,7 +65,7 @@ export default function ResearchProposal() {
               {section.paragraphs.slice(1).map((text, index) => <Paragraph text={text} key={index} />)}
             </section>
           ))}
-          <section className="t-update-topic">
+          <section className="t-update-topic" id="references">
             <h2>References</h2>
             <ol className="t-proposal-references">
               {references.map(([href, title, note], index) => (
