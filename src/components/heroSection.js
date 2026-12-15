@@ -7,7 +7,7 @@ export default function HeroSection() {
             Bennett James<br />Bishop<span className="t-cursor" aria-hidden="true"></span>
           </h1>
           <div className="t-meta">
-            <div className="t-meta-row"><span className="k">focus</span><span className="v green">AI control</span></div>
+            <div className="t-meta-row"><span className="k">focus</span><span className="v green">AI safety</span></div>
             <div className="t-meta-row"><span className="k">role</span><span className="v">Independent Researcher</span></div>
             <div className="t-meta-row"><span className="k">prev</span><span className="v">Northstar · Payflow (YC S20)</span></div>
           </div>

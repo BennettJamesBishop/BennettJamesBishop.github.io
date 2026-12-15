@@ -125,10 +125,10 @@ export const projects_array: Projects_Array = [
     type: 'RAG Chatbot',
     objective: 'The UCSB Big Bee Lab houses thousands of pages of domain-specific entomology literature, along with vast image and tabular datasets. Researchers needed a way to quickly query this knowledge base without manually sifting through documents. I set out to build a multimodal RAG chatbot that could understand and retrieve information across text, images, and structured data.',
     results: [
-      {paragraph: 'Saved an estimated 2000 person-years in taxonomy research by indexing thousands of pages of domain-specific literature. I architected a multimodal RAG chatbot using LangChain, GPT-4, CLIP embeddings, and a Qdrant vector database.'},
+      {paragraph: 'Built a multimodal RAG chatbot prototype that let researchers search 3,000+ pages of entomology literature alongside image and tabular data. I architected it using LangChain, GPT-4, CLIP embeddings, and a Qdrant vector database.'},
       {paragraph: 'Beyond the technical work, I mentored a team of 5 researchers, teaching fundamentals of NLP and information retrieval to both the team and lab directors.'},
     ],
-    metric: 'saved an estimated 2,000 person-years in taxonomy research',
+    metric: 'Indexed 3,000+ pages of multimodal entomology literature.',
     demo: {
       title: "ChatGBeeT Poster Presentation",
       url: `${process.env.PUBLIC_URL}/chatGBeeT/CHAT G-BEE-T Poster Presentation.pdf`,
@@ -191,7 +191,7 @@ export const projects_array: Projects_Array = [
       {url: `${process.env.PUBLIC_URL}/certificate/deep_learning_certificate.jpeg`},
     ],
     links: [],
-    date: '2024',
+    date: 'Mar 2025',
   },
 
   //Brainsink

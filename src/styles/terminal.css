@@ -606,6 +606,10 @@ section[id] { scroll-margin-top: 76px; }
 .t-current-work h4 { font-size: 22px; font-weight: 500; line-height: 1.4; margin: 22px 0 12px; }
 .t-current-work-item + .t-current-work-item { margin-top: 28px; padding-top: 8px; border-top: 1px solid var(--rule-2); }
 .t-current-work p, .t-journal-preview p { max-width: 68ch; color: var(--fg-dim); line-height: 1.8; }
+.t-current-work-pending-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; }
+.t-current-work-pending-heading h4 { margin-bottom: 6px; }
+.t-current-work-pending-status { color: var(--accent); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+.t-current-work-pending p { margin-top: 0; }
 .t-document-pending { display: inline-block; font-size: 12px; margin-top: 12px; }
 .t-current-work .t-proposal-status { font-size: 12px; margin-top: 18px; }
 .t-proposal-link { display: inline-block; color: var(--accent); margin-top: 12px; padding: 10px 0; font-size: 13px; }
