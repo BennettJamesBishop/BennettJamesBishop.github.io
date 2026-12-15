@@ -26,7 +26,7 @@ export default function ControlSection() {
         </div>
         <div className="t-current-work-item t-current-work-pending">
           <div className="t-current-work-pending-heading">
-            <h4>Apart Research Hackathon</h4>
+            <h4>Apart Research Sprint</h4>
             <span className="t-current-work-pending-status">Writeup pending review</span>
           </div>
           <p>A writeup will follow after the information-hazard review is complete.</p>
